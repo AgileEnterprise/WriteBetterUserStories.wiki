@@ -18,3 +18,19 @@ Reason to split stories:
 The Agile Manifesto **Working Software is the primary measure of progress.**
 Each story should truly represent progress
 
+Technique Splitting User Stories:
+* Splitting by Interface
+* Potentially shippable
+
+Each iteration was useful
+* In each iteration, team developed something useful (not just document)
+* Each story could be assessed as Done/ Not Started
+* This was example of splitting by rules (The second of five techniques for splitting any story)
+
+
+
+
+
+
+
+
